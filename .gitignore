@@ -1,0 +1,37 @@
+﻿# Ignore all data and heavy folders
+videos_train/
+videos_test/
+videos/
+videos_*/
+ccd_frames/
+nexar_collision_data/
+images/
+assets/
+logs/
+weights/
+*.h5
+*.ckpt
+*.pth
+*.mp4
+*.avi
+*.mkv
+*.zip
+*.tar.gz
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Jupyter junk
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
